@@ -4,3 +4,4 @@ https://gi-to-yt.github.io/ のファイル。ゆびタイプ（https://gi-to-yt
 
 - `.nojekyll`：これがないと、GitHub Pages が `.well-known` を公開しない
 - `index.html`：トップに来た人をゆびタイプへ送る
+- `ads.txt`：Google AdSense が「このサイトの広告の持ち主」を確かめるためのファイル
