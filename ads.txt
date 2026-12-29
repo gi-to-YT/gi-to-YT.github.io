@@ -1,2 +1,3 @@
 google.com, pub-6484102107977265, DIRECT, f08c47fec0942fa0
 i-mobile.co.jp, 85934, DIRECT
+playgama.com, p_4e442a8f-eac8-46cc-b723-d991cfa29a6c, DIRECT
